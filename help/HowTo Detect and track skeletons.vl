@@ -920,7 +920,7 @@
       </p:NodeReference>
       <Patch Id="LUU52PwQUqxOlameyvNDx6">
         <Canvas Id="QiaOT05dSAZMOILwwwTHgr" CanvasType="Group">
-          <Node Bounds="65,80,325,19" Id="TCBT8edndfBLFStzW3NYMD">
+          <Node Bounds="65,80,285,19" Id="TCBT8edndfBLFStzW3NYMD">
             <p:NodeReference LastCategoryFullName="Devices.ZED" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="ZED" />

@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="EM0Z7zkFioUM1Lrtw85Ms0" LanguageVersion="2024.6.7" Version="0.128">
-  <NugetDependency Id="Bd6sOtUJqLiLbvQ8lUkoBM" Location="VL.CoreLib" Version="2024.6.7" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="EM0Z7zkFioUM1Lrtw85Ms0" LanguageVersion="2025.7.4" Version="0.128">
+  <NugetDependency Id="Bd6sOtUJqLiLbvQ8lUkoBM" Location="VL.CoreLib" Version="2025.7.4" />
   <Patch Id="L7mQ3Iu05N2OM3k6WWz3qA">
     <Canvas Id="RPa0xaHMwSUNbql5TPHfGU" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -15,13 +15,14 @@
       </p:NodeReference>
       <Patch Id="Ig65plbrcN5LKokZkV7a48">
         <Canvas Id="C206fgVtkQqOHnSnTJAMAU" CanvasType="Group">
-          <Node Bounds="102,149,325,19" Id="MLgCgQgT6pCMAnFfGzY2Dq">
+          <Node Bounds="102,149,285,19" Id="MLgCgQgT6pCMAnFfGzY2Dq">
             <p:NodeReference LastCategoryFullName="Devices.ZED" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="ZED" />
             </p:NodeReference>
             <Pin Id="RdCvWLsFBQpLESkNJpcTYf" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="MRlblTzUCWAPVYP5ldT6sV" Name="SDK GPU id" Kind="InputPin" IsHidden="true" />
+            <Pin Id="LsceUUKsa2PP4DPHYo0WJv" Name="Streaming Sources" Kind="InputPin" IsHidden="true" />
             <Pin Id="GGgWFZiXv1wLgsTmLKwXd1" Name="Device" Kind="InputPin" />
             <Pin Id="FI246n69G9XLvWKOPJLj8H" Name="Resolution" Kind="InputPin" />
             <Pin Id="UMd1MnoUjBCMycMI1Wxyjc" Name="Depth Mode" Kind="InputPin" />
@@ -59,7 +60,7 @@
             <Pin Id="QlqSkkrIEFUMke7JjEAw0r" Name="On Data" Kind="OutputPin" />
             <Pin Id="FsTdVGoDe3QOniHE0bweBh" Name="Last Error" Kind="OutputPin" />
           </Node>
-          <Pad Id="T82BCYs8CR9PTivWAVPNuJ" Comment="View" Bounds="168,439,144,15" ShowValueBox="true" isIOBox="true" Value="LEFT">
+          <Pad Id="T82BCYs8CR9PTivWAVPNuJ" Comment="View" Bounds="168,439,177,15" ShowValueBox="true" isIOBox="true" Value="LEFT">
             <p:TypeAnnotation LastCategoryFullName="sl" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="TypeFlag" Name="VIEW" />
             </p:TypeAnnotation>

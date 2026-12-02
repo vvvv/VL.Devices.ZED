@@ -13191,6 +13191,6 @@
   <PlatformDependency Id="Gaz8czwLQkDOCRlJpkjm8k" Location="Stride.dll" />
   <NugetDependency Id="QryVusKv484Mxip3vfx4w7" Location="VL.Stride.TextureFX" Version="2025.7.4" />
   <PlatformDependency Id="NZov2Jir4PWPl37160okDB" Location="./lib/net6.0/VL.Devices.ZED.dll" />
-  <NugetDependency Id="DPqYTBFLt1sNUCSMT5mxpb" Location="VL.Skeleton" Version="0.0.0" />
-  <NugetDependency Id="QkIanhIt4XkO6PdEdxaLMa" Location="Stereolabs.zed" Version="5.5.0" />
+  <NugetDependency Id="DPqYTBFLt1sNUCSMT5mxpb" Location="VL.Skeleton" Version="0.0.7" />
+  <NugetDependency Id="QkIanhIt4XkO6PdEdxaLMa" Location="Stereolabs.zed" Version="5.6.0" />
 </Document>

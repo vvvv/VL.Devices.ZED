@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="M8dYQ3tytRaLJWwS4sdwJE" LanguageVersion="2024.6.6" Version="0.128">
+<Document xmlns:p="property" xmlns:r="reflection" Id="M8dYQ3tytRaLJWwS4sdwJE" LanguageVersion="2025.7.4" Version="0.128">
   <Patch Id="KGEhufBXeFjLrlBfRgNhOx">
     <Canvas Id="HX7uQRwtmRULdiMv6q9FqP" DefaultCategory="Main" CanvasType="FullCategory">
       <!--
@@ -24,12 +24,13 @@
               <Pin Id="QbYkT1KFVBdQMJgAqAh8eK" Name="Blend State" Kind="InputPin" />
               <Pin Id="OkHc4NB2sLpPRbxNbixLFw" Name="Rasterizer State" Kind="InputPin" />
               <Pin Id="BI60TMCbUeoPObO2cmrirV" Name="Depth Stencil State" Kind="InputPin" />
-              <Pin Id="Gahqv2MdVx8OMgp1iaOx5G" Name="Mesh" Kind="InputPin" />
-              <Pin Id="ArhnLpJ2m0ZPHvB5QPeCCA" Name="Instance Count" Kind="InputPin" DefaultValue="2073600" />
-              <Pin Id="GP545H78Wb4PqhaOM9C25T" Name="Profiling Name" Kind="InputPin" />
               <Pin Id="FKUA3c3SKYrNndXCWJoP0R" Name="Topology" Kind="InputPin" />
               <Pin Id="TMEgAZ2pwKhLFT7PcHkb1Y" Name="Draw Count" Kind="InputPin" />
               <Pin Id="AVFFqirNmLBOuGtjiFUPyM" Name="Output" Kind="StateOutputPin" />
+              <Pin Id="Gahqv2MdVx8OMgp1iaOx5G" Name="Mesh" Kind="InputPin" />
+              <Pin Id="ArhnLpJ2m0ZPHvB5QPeCCA" Name="Instance Count" Kind="InputPin" DefaultValue="2073600" />
+              <Pin Id="GP545H78Wb4PqhaOM9C25T" Name="Profiling Name" Kind="InputPin" />
+              <Pin Id="G5X46qkyh5LOy8oanuqkQR" Name="Enabled" Kind="InputPin" />
             </Node>
             <Node Bounds="433,540,165,19" Id="KDPawCcxGJIMTEUTGlvgyQ">
               <p:NodeReference LastCategoryFullName="Stride.Rendering" LastDependency="VL.Stride.vl">
@@ -154,7 +155,7 @@
       </p:NodeReference>
       <Patch Id="TcdacUwtXonNGyPwpWjZTe">
         <Canvas Id="IpqJ0tMO8dfM7zR8vb0sUE" CanvasType="Group">
-          <Node Bounds="166,175,365,19" Id="S0aj9FVzSIxMDGgLFraZ0S">
+          <Node Bounds="-13,180,285,19" Id="S0aj9FVzSIxMDGgLFraZ0S">
             <p:NodeReference LastCategoryFullName="VL.Devices.ZED" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="ZED" />
@@ -162,6 +163,7 @@
             </p:NodeReference>
             <Pin Id="JlOvL3LoMBGMmb9CuF36B5" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="KbjWKQQAbR2MBnbBPvRlA5" Name="SDK GPU id" Kind="InputPin" IsHidden="true" />
+            <Pin Id="VtEsX2lMFVnNfFall88ahT" Name="Streaming Sources" Kind="InputPin" IsHidden="true" />
             <Pin Id="BXqc1NKS8TLMpX10okxyas" Name="Device" Kind="InputPin" />
             <Pin Id="R37A4WjhHkNLkI4YjlYjWw" Name="Resolution" Kind="InputPin" DefaultValue="HD1080" />
             <Pin Id="Upr74hB74stNHkZB8vp2pf" Name="Depth Mode" Kind="InputPin" />
@@ -185,11 +187,12 @@
             <Pin Id="CUwwMikanSaM68a5ppXaR1" Name="Resolution" Kind="OutputPin" />
             <Pin Id="ViXPERZV8AJPjK78ulsJTY" Name="Is Open" Kind="OutputPin" />
           </Node>
-          <Node Bounds="166,343,77,19" Id="KWgZZajtqy5NzRCPtSASOY">
+          <Node Bounds="-13,348,77,19" Id="KWgZZajtqy5NzRCPtSASOY">
             <p:NodeReference LastCategoryFullName="VL.Devices.ZED" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="DepthImage" />
             </p:NodeReference>
+            <p:HelpFocus p:Assembly="VL.Lang" p:Type="VL.Model.HelpPriority">High</p:HelpFocus>
             <Pin Id="TelPSll9ykGNk3RIgkRKMP" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="Sq6pu4FnMQaON5eOL8APrD" Name="Camera" Kind="InputPin" />
             <Pin Id="HsM2IfUU1sIP4DAJfHBAz0" Name="Measure" Kind="InputPin" />
@@ -197,8 +200,8 @@
             <Pin Id="U44dfoRmL1tM4gb4n9taLv" Name="On Data" Kind="OutputPin" />
             <Pin Id="OCN9R3woTu0O3TEznnCj8t" Name="Last Error" Kind="OutputPin" />
           </Node>
-          <Pad Id="S36nWG251fWLxYsutYyOK3" Comment="Last Error" Bounds="240,397,252,15" ShowValueBox="true" isIOBox="true" />
-          <Node Bounds="166,452,75,19" Id="IpdD4F8aTRPNcII73t0SiS">
+          <Pad Id="S36nWG251fWLxYsutYyOK3" Comment="Last Error" Bounds="61,402,259,15" ShowValueBox="true" isIOBox="true" />
+          <Node Bounds="-13,457,75,19" Id="IpdD4F8aTRPNcII73t0SiS">
             <p:NodeReference LastCategoryFullName="VL.Devices.ZED" LastDependency="Explanation Render the pointcloud.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="CameraMesh" />
@@ -208,12 +211,12 @@
             <Pin Id="IdXogaC0p3RLD03hP9sDSI" Name="Resolution" Kind="InputPin" />
             <Pin Id="KngjqQBMVFGMzVTRxZw86X" Name="Output" Kind="OutputPin" />
           </Node>
-          <Pad Id="BokOoTTyRwiOLMdAqim60v" Comment="Measure" Bounds="240,308,130,15" ShowValueBox="true" isIOBox="true" Value="XYZRGBA">
+          <Pad Id="BokOoTTyRwiOLMdAqim60v" Comment="Measure" Bounds="61,313,137,15" ShowValueBox="true" isIOBox="true" Value="XYZRGBA">
             <p:TypeAnnotation LastCategoryFullName="sl" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="TypeFlag" Name="MEASURE" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="166,556,105,19" Id="I2kZOgI7bA6LZqFfSfrzkA">
+          <Node Bounds="-13,561,105,19" Id="I2kZOgI7bA6LZqFfSfrzkA">
             <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
@@ -229,7 +232,7 @@
             <Pin Id="FHlny6KXU3DNSVCAIJZtCx" Name="Enabled" Kind="InputPin" />
             <Pin Id="PRL2HL8jDyXQVGK4NGZriT" Name="Output" Kind="OutputPin" />
           </Node>
-          <Node Bounds="186,525,185,19" Id="MiFQj0XafgrPDHwUKpEtKd">
+          <Node Bounds="7,530,185,19" Id="MiFQj0XafgrPDHwUKpEtKd">
             <p:NodeReference LastCategoryFullName="Stride.Lights" LastDependency="VL.Stride.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="DirectionalLight" />
@@ -246,64 +249,70 @@
             <Pin Id="NMtCb2XwkX1LdutJN6BXoP" Name="Name" Kind="InputPin" />
             <Pin Id="Cv7R39X83uWPHcOABSTBn0" Name="Enabled" Kind="InputPin" />
             <Pin Id="PrWpVtnTCVrNEdnVS6aa4t" Name="Show Helper" Kind="InputPin" IsHidden="true" />
+            <Pin Id="O3u01Obm9y2O0QLtYVfYzI" Name="Output" Kind="OutputPin" IsHidden="true" />
             <Pin Id="Rv3vi56qaLHPTV7TNFgxyD" Name="Entity" Kind="OutputPin" />
           </Node>
-          <Node Bounds="126,658,245,19" Id="Rb7UlBN38AmNXnA5ZcYzli">
-            <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.vl">
-              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
-              <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
-            </p:NodeReference>
-            <Pin Id="Jk54kot96KLOG6ehj7iqJz" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="OldGq9z1kBUOMlFUzP7sLp" Name="Bounds" Kind="InputPin" DefaultValue="1158, 93, 665, 415">
-              <p:TypeAnnotation LastCategoryFullName="2D" LastDependency="VL.CoreLib.vl">
-                <Choice Kind="TypeFlag" Name="Rectangle" />
-              </p:TypeAnnotation>
-            </Pin>
-            <Pin Id="GJoKUsRzLNFLcSkqSYnRHH" Name="Bound to Document" Kind="InputPin" DefaultValue="True">
-              <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-                <Choice Kind="TypeFlag" Name="Boolean" />
-              </p:TypeAnnotation>
-            </Pin>
-            <Pin Id="IoIFhXC7snBNFuETl6GXfG" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
-            <Pin Id="QZjTzf0QvSTOTBEO9en2s0" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
-            <Pin Id="KEyC7GJIYCgLix58tHQOlP" Name="Back Buffer Format" Kind="InputPin" IsHidden="true" />
-            <Pin Id="CWcn60FlfIvQGpCFRTu7wz" Name="Depth Buffer Format" Kind="InputPin" IsHidden="true" />
-            <Pin Id="G7Zebe882KpNeU0D18LvyO" Name="Input" Kind="InputPin" />
-            <Pin Id="Lx1wNSYMXojL8AgRGj0ZQM" Name="Camera" Kind="InputPin" />
-            <Pin Id="TZa9n7H3DfkM85SufBMudP" Name="Enable Default Camera" Kind="InputPin" />
-            <Pin Id="KKiSEL8mD17NubcG4O8WvA" Name="Title" Kind="InputPin" />
-            <Pin Id="NsaUgBwsspvLCM8kidMgd6" Name="Clear Color" Kind="InputPin" />
-            <Pin Id="BeoJ4Zbx0DuOIWE91uBk4D" Name="Clear" Kind="InputPin" />
-            <Pin Id="CUTScSEzlupOfLb1A6dDxi" Name="Post Effects" Kind="InputPin" />
-            <Pin Id="G9Q8J8SfjgVPjuD7RqwFC6" Name="Enable Default Post Effects" Kind="InputPin" />
-            <Pin Id="EGnwa9NqLXrOxnELIynpml" Name="Render Group Mask" Kind="InputPin" IsHidden="true" />
-            <Pin Id="E4XexueKnfSLYCdzX2UIZM" Name="Commands" Kind="InputPin" IsHidden="true" />
-            <Pin Id="DJWFndYplHsPSgp6tGPOrT" Name="Enable Keyboard Shortcuts" Kind="InputPin" />
-            <Pin Id="NX4D6K1H7jPO6wVYTSJgdH" Name="Model Effect Name" Kind="InputPin" IsHidden="true" />
-            <Pin Id="DT72QpE5lmiLofqjq2PM5j" Name="Additional Scene Renderers" Kind="InputPin" IsHidden="true" />
-            <Pin Id="MIW51HL5vf7L3jKbZIeIKX" Name="Enabled" Kind="InputPin" />
-            <Pin Id="DG422CV6RJYL3cy9FXDQkl" Name="Present Interval" Kind="InputPin" />
-            <Pin Id="NsQBNc7MIvuQKJZCEoWfnY" Name="MSAALevel" Kind="InputPin" IsHidden="true" />
-            <Pin Id="UgEatPo5ZLpOQ0jZNcs4Ik" Name="MSAAResolver" Kind="InputPin" IsHidden="true" />
-            <Pin Id="NddUPOCc1VeLqwSFHTaWkJ" Name="Light Shafts" Kind="InputPin" IsHidden="true" />
-            <Pin Id="VgDE3LWsmqrQUE7FJUikv5" Name="VR Settings" Kind="InputPin" IsHidden="true" />
-            <Pin Id="Ny7ljDs5CJ4PB61QqkZp8R" Name="Viewport Settings" Kind="InputPin" IsHidden="true" />
-            <Pin Id="PdIDccpEeaMP6jwOt2NnQH" Name="Subsurface Scattering Blur Settings" Kind="InputPin" IsHidden="true" />
-            <Pin Id="EVtvosE5nqGMm0IHNqa6pK" Name="Bind Depth As Resource During Transparent Rendering" Kind="InputPin" IsHidden="true" />
-            <Pin Id="CV5UFfOVHfMNGrplAj6z2D" Name="Output" Kind="OutputPin" />
-            <Pin Id="FPhdKkwasQPPTn2EsnrGEw" Name="Client Bounds" Kind="OutputPin" />
-            <Pin Id="IBfudBJNHxBQc9wHg32oOH" Name="Input Source" Kind="OutputPin" />
-            <Pin Id="LeejVHSqhlZQL4QcKreoGe" Name="Back Buffer" Kind="OutputPin" />
-            <Pin Id="JNGeV3YjtcBMbljI9EBTx6" Name="Depth Buffer" Kind="OutputPin" />
-          </Node>
-          <Pad Id="I7PDzR9FipQMp8gaI2DsVo" Comment="Clear Color" Bounds="248,633,136,15" ShowValueBox="true" isIOBox="true" Value="0.535294, 0.535294, 0.535294, 1">
+          <Pad Id="I7PDzR9FipQMp8gaI2DsVo" Comment="Clear Color" Bounds="69,645,136,15" ShowValueBox="true" isIOBox="true" Value="0.535294, 0.535294, 0.535294, 1">
             <p:TypeAnnotation LastCategoryFullName="Color" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="RGBA" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="T7ij84zGAXvLF3HugHoHGy" Comment="Is Open" Bounds="527,219,35,35" ShowValueBox="true" isIOBox="true" />
-          <Pad Id="FeS0pFfveLUNmhTAjudSYl" Comment="In Progress" Bounds="287,236,35,35" ShowValueBox="true" isIOBox="true" />
+          <Pad Id="T7ij84zGAXvLF3HugHoHGy" Comment="Is Open" Bounds="269,221,35,35" ShowValueBox="true" isIOBox="true" />
+          <Pad Id="FeS0pFfveLUNmhTAjudSYl" Comment="In Progress" Bounds="82,221,35,35" ShowValueBox="true" isIOBox="true" />
+          <Pad Id="JjWXAOOhUJwPrPTzbcgESa" Comment="Depth Mode" Bounds="29,140,98,15" ShowValueBox="true" isIOBox="true" Value="QUALITY">
+            <p:TypeAnnotation LastCategoryFullName="Devices.ZED" LastDependency="VL.Devices.ZED.vl">
+              <Choice Kind="TypeFlag" Name="DEPTH_MODE" />
+            </p:TypeAnnotation>
+          </Pad>
+          <Node Bounds="-13,675,205,19" Id="KVQSFjsTBFFN28RIX4s7GM">
+            <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
+            </p:NodeReference>
+            <Pin Id="EU08CIjh9XcOjb0OBereIh" Name="Bounds" Kind="InputPin" DefaultValue="1000, 40, 786, 432" IsHidden="true" />
+            <Pin Id="GveyAiS0kzZPWOmgOL7224" Name="Bound to Document" Kind="InputPin" DefaultValue="True" IsHidden="true" />
+            <Pin Id="R1Hudrt22eyNpeIp3WBtUB" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
+            <Pin Id="AQuaJEr7ghxNKBMHw7YcTn" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Lv8RpZOmnigLcaMsfWzrQY" Name="Back Buffer Format" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Ek2Nuvh84IsMtg5ZwlLsJy" Name="Depth Buffer Format" Kind="InputPin" IsHidden="true" />
+            <Pin Id="OKZleVdpi5FOA3c5jRGFS7" Name="Input Priority" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Jlx6VaRFXxiLBuS9Bn0OgB" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="JwPHTomA2soN4eBsh1wHpV" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+            <Pin Id="S8Ru1FMaIjhMu1VPNAU6NR" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
+            <Pin Id="U8GjRlinZLuPHb5DRJPHAw" Name="Is Borderless" Kind="InputPin" IsHidden="true" />
+            <Pin Id="LOfZEFRHnUfPuPBX48xRDL" Name="Input" Kind="InputPin" />
+            <Pin Id="Kj93pxe5hlaL4z8ddvThfi" Name="Camera" Kind="InputPin" />
+            <Pin Id="QRCG51xxLtKMi50GT1E7NA" Name="Enable Default Camera" Kind="InputPin" />
+            <Pin Id="NoBQ3Bfa8rxQEEbiOtn1jf" Name="Title" Kind="InputPin" />
+            <Pin Id="LyErZ0QpCZ1NTdwLPGu2Nz" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
+            <Pin Id="G7c4tcBb6F2Ms3Y6zVt4mo" Name="Clear Color" Kind="InputPin" />
+            <Pin Id="GA9HV0KWb8jOZA4nHWoQtv" Name="Clear" Kind="InputPin" />
+            <Pin Id="NffvGrALwZ5NynHYb3Br7z" Name="Post Effects" Kind="InputPin" />
+            <Pin Id="TUb8LyNVDW4P4vkIjF2Jh6" Name="Enable Default Post Effects" Kind="InputPin" />
+            <Pin Id="G7yTETRJIyqQCqf9nVwlow" Name="Render Group Mask" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Abwvm2Cgt6jMpNmQ1nKVv1" Name="Commands" Kind="InputPin" IsHidden="true" />
+            <Pin Id="ATmK4AaspirMkahBbKqfmj" Name="Enable Keyboard Shortcuts" Kind="InputPin" />
+            <Pin Id="EOvUH49jmVhPIRodKKz3jX" Name="Model Effect Name" Kind="InputPin" IsHidden="true" />
+            <Pin Id="TnaG4kLdNX9OinCU19yyv8" Name="Additional Scene Renderers" Kind="InputPin" IsHidden="true" />
+            <Pin Id="JBJ79B9gQXCOUs2KDKfOkz" Name="Enabled" Kind="InputPin" />
+            <Pin Id="MFseNNGqWVjLzCmKwWon4e" Name="Input Source" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Bi3ZJSVv1lhNMBFA2BoErO" Name="Present Interval" Kind="InputPin" />
+            <Pin Id="CnCCs4xcScALIcXrLrTzKh" Name="Output" Kind="OutputPin" />
+            <Pin Id="MkqRyCOUVMSLABmWQ5v9yQ" Name="Client Bounds" Kind="OutputPin" />
+            <Pin Id="GcV5hWpz3e1Mrb7592pcH8" Name="Input Source" Kind="OutputPin" />
+            <Pin Id="K1bHls2fCfTOITbt1luFMk" Name="MSAALevel" Kind="InputPin" IsHidden="true" />
+            <Pin Id="FA8Tt5rauxxLLapQ963UFF" Name="MSAAResolver" Kind="InputPin" IsHidden="true" />
+            <Pin Id="S6rgsqNeUBVPeTSOBKmdD3" Name="Light Shafts" Kind="InputPin" IsHidden="true" />
+            <Pin Id="G8d2MybjfOPOqWdsgAgexB" Name="VR Settings" Kind="InputPin" IsHidden="true" />
+            <Pin Id="LmPvrST9eCGOIthXedXDlo" Name="Viewport Settings" Kind="InputPin" IsHidden="true" />
+            <Pin Id="G2GaMIlOt0eP1gl2A8fvU4" Name="Subsurface Scattering Blur Settings" Kind="InputPin" IsHidden="true" />
+            <Pin Id="PRnNneeUdhWMDiP5T4YZbx" Name="Bind Depth As Resource During Transparent Rendering" Kind="InputPin" IsHidden="true" />
+            <Pin Id="TbtxEWLaDKrOnm8aF2W2ls" Name="Present Call Intercept" Kind="InputPin" IsHidden="true" />
+            <Pin Id="E0Ty8tgIm32P7LUA0ijn9o" Name="Output Color Space" Kind="InputPin" IsHidden="true" />
+            <Pin Id="EzrdL8ytylKPlrRdMigIeY" Name="Backbuffer Format" Kind="InputPin" IsHidden="true" />
+            <Pin Id="KUPoFxXzCFSPDkKV1GKouy" Name="Back Buffer" Kind="OutputPin" IsHidden="true" />
+            <Pin Id="VWdQus31XEmN46MSjSYbKF" Name="Depth Buffer" Kind="OutputPin" IsHidden="true" />
+          </Node>
         </Canvas>
         <Patch Id="H2cbU4Kptj7OH6q1NrcwYL" Name="Create" />
         <Patch Id="ArnguBeYaipOFcqabD0uBX" Name="Update" />
@@ -316,16 +325,17 @@
         <Link Id="M8Ficsf3XAwMoctktX1aIg" Ids="OCopLXplHzHNBSx7L7SAP2,Sq6pu4FnMQaON5eOL8APrD" />
         <Link Id="Jrk7rMnHVEIQSYJJjwDa44" Ids="BokOoTTyRwiOLMdAqim60v,HsM2IfUU1sIP4DAJfHBAz0" />
         <Link Id="JMeIbzM9r3LNJEZs9XTnwP" Ids="CUwwMikanSaM68a5ppXaR1,IdXogaC0p3RLD03hP9sDSI" />
-        <Link Id="Myzu0IhzpuMO2eRA5gupxZ" Ids="PRL2HL8jDyXQVGK4NGZriT,G7Zebe882KpNeU0D18LvyO" />
-        <Link Id="B5QsI9fYQOOP1g7xJjL9UO" Ids="I7PDzR9FipQMp8gaI2DsVo,NsaUgBwsspvLCM8kidMgd6" />
         <Link Id="LYaoKAI1aCNObdETCY3nwU" Ids="KngjqQBMVFGMzVTRxZw86X,Eqp6ZVtp17HM2ub6H7rr02" />
         <Link Id="LuIUIvT1gprQK3LtO6RhIx" Ids="Rv3vi56qaLHPTV7TNFgxyD,OhnaWMhHj1TLJpDK3VC2mj" />
         <Link Id="VHaslZZUj8fPOWuXJXT3tN" Ids="ViXPERZV8AJPjK78ulsJTY,T7ij84zGAXvLF3HugHoHGy" />
         <Link Id="NFwNCjmLBXHPib7mZLIN77" Ids="Th6NTqRDmwRLORh3nIGYwN,FeS0pFfveLUNmhTAjudSYl" />
+        <Link Id="S9vlxjh0BBwPSEvoP4naTs" Ids="JjWXAOOhUJwPrPTzbcgESa,Upr74hB74stNHkZB8vp2pf" />
+        <Link Id="I7R0ojWfgHQLQbqH1uaHir" Ids="PRL2HL8jDyXQVGK4NGZriT,LOfZEFRHnUfPuPBX48xRDL" />
+        <Link Id="UvmnUSmgjx4OwFRKMMqCej" Ids="I7PDzR9FipQMp8gaI2DsVo,G7c4tcBb6F2Ms3Y6zVt4mo" />
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="KGvMCjqSyiUQWfyIuZjAss" Location="VL.CoreLib" Version="2024.6.6" />
-  <NugetDependency Id="NxJTplEI3VyNroTwBbXooo" Location="VL.Stride" Version="2024.6.6" />
+  <NugetDependency Id="KGvMCjqSyiUQWfyIuZjAss" Location="VL.CoreLib" Version="2025.7.4" />
+  <NugetDependency Id="NxJTplEI3VyNroTwBbXooo" Location="VL.Stride" Version="2025.7.4" />
   <NugetDependency Id="KEj5ktot9eRMqDkFwlTohJ" Location="VL.Devices.ZED" Version="0.0.0" />
 </Document>

@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="Ca1FWML8Y4NNnBwT8mp88l" LanguageVersion="2024.6.6" Version="0.128">
-  <NugetDependency Id="LYkBaflR8WcM0PuhgLPFCu" Location="VL.CoreLib" Version="2024.6.6" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="Ca1FWML8Y4NNnBwT8mp88l" LanguageVersion="2025.7.4" Version="0.128">
+  <NugetDependency Id="LYkBaflR8WcM0PuhgLPFCu" Location="VL.CoreLib" Version="2025.7.4" />
   <Patch Id="TrMr5Ih04d4PbP24GCmHM0">
     <Canvas Id="PV3L9SVePlwOZngqOr5LBs" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -15,7 +15,7 @@
       </p:NodeReference>
       <Patch Id="NARW0JEaoqoNQ0JXY52BYa">
         <Canvas Id="EKQBvTOJxEZNCMa5nFk93u" CanvasType="Group">
-          <Node Bounds="581,349,325,19" Id="QYTPdJ6xj99Nk0sXVRxcfM">
+          <Node Bounds="581,349,285,19" Id="QYTPdJ6xj99Nk0sXVRxcfM">
             <p:NodeReference LastCategoryFullName="Devices.ZED" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="ZEDPlayer" />
@@ -81,7 +81,7 @@
               <p:buttonmode p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.ButtonModeEnum">Toggle</p:buttonmode>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="BKA3Uve9xYgMHIzABhEUgu" Comment="Error" Bounds="220,405,257,15" ShowValueBox="true" isIOBox="true" />
+          <Pad Id="BKA3Uve9xYgMHIzABhEUgu" Comment="Error" Bounds="220,405,259,15" ShowValueBox="true" isIOBox="true" />
           <Node Bounds="898,651,196,19" Id="Avzxnq3SiDpNq61mYW4UdB">
             <p:NodeReference LastCategoryFullName="Devices.ZED" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
@@ -158,14 +158,15 @@
               <p:buttonmode p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.ButtonModeEnum">Bang</p:buttonmode>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="A4aKlBh5VW5LwAbyFaK7HA" Comment="Is Open" Bounds="904,417,35,35" ShowValueBox="true" isIOBox="true" />
-          <Node Bounds="76,156,305,19" Id="FlpuJzabUeEPlGLS5a97HH">
+          <Pad Id="A4aKlBh5VW5LwAbyFaK7HA" Comment="Is Open" Bounds="863,401,35,35" ShowValueBox="true" isIOBox="true" />
+          <Node Bounds="76,156,285,19" Id="FlpuJzabUeEPlGLS5a97HH">
             <p:NodeReference LastCategoryFullName="Devices.ZED" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="ZED" />
             </p:NodeReference>
             <Pin Id="AuRXHHolm1gQUGTWsUNR2P" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="V5PokQmy0GxOqmxsyI8o2m" Name="SDK GPU id" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Kh8Zh6CJJDUMzTPox9CKH0" Name="Streaming Sources" Kind="InputPin" IsHidden="true" />
             <Pin Id="Nz104XoI2EQQZwC4ud5FNR" Name="Device" Kind="InputPin" />
             <Pin Id="L28ez5jhBKJM9Bj6rufSYh" Name="Resolution" Kind="InputPin" />
             <Pin Id="JdZ5aGkri0APDqlgwIZL0l" Name="Depth Mode" Kind="InputPin" />
@@ -189,7 +190,7 @@
             <Pin Id="PT3AFDb7dQ0PcQyDGfytNY" Name="Resolution" Kind="OutputPin" />
             <Pin Id="DBI2rSJvtxeN9whWXsc1T7" Name="Is Open" Kind="OutputPin" />
           </Node>
-          <Pad Id="JpqRYoQh6MDNWKX1GJG5d8" Comment="Enabled" Bounds="903,298,35,35" ShowValueBox="true" isIOBox="true" Value="True">
+          <Pad Id="JpqRYoQh6MDNWKX1GJG5d8" Comment="Enabled" Bounds="863,291,35,35" ShowValueBox="true" isIOBox="true" Value="True">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="ImmutableTypeFlag" Name="Boolean" />
             </p:TypeAnnotation>

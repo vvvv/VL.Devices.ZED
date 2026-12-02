@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="BpiiPrsPlEZOE4n2BsFWqO" LanguageVersion="2024.6.6" Version="0.128">
-  <NugetDependency Id="J4lQsS3MgtMQaJfB35p0Y7" Location="VL.CoreLib" Version="2024.6.6" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="BpiiPrsPlEZOE4n2BsFWqO" LanguageVersion="2025.7.4" Version="0.128">
+  <NugetDependency Id="J4lQsS3MgtMQaJfB35p0Y7" Location="VL.CoreLib" Version="2025.7.4" />
   <Patch Id="SI2kXiTpIXmPLPLPJgpd1q">
     <Canvas Id="Du0qCxuV6kIMDjdSLEVHhU" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -27,7 +27,7 @@
             <Pin Id="GMOb6En25ElMoe5p6W9Y06" Name="On Data" Kind="OutputPin" />
             <Pin Id="EJoy8Gg1Q7qMUPg8ujcEKl" Name="Last Error" Kind="OutputPin" />
           </Node>
-          <Pad Id="QJfDcwO9D0wLfH85tNnLyk" Comment="Measure" Bounds="491,208,130,15" ShowValueBox="true" isIOBox="true" Value="XYZRGBA">
+          <Pad Id="QJfDcwO9D0wLfH85tNnLyk" Comment="Measure" Bounds="490,201,137,15" ShowValueBox="true" isIOBox="true" Value="XYZRGBA">
             <p:TypeAnnotation LastCategoryFullName="sl" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="TypeFlag" Name="MEASURE" />
             </p:TypeAnnotation>
@@ -147,6 +147,7 @@
             <Pin Id="E87K1C3MeoIPSCbLKCukhd" Name="Cull Mode" Kind="InputPin" />
             <Pin Id="LHIF37XM8edMA4pPdfsz1T" Name="Transparency" Kind="InputPin" />
             <Pin Id="AK2JkLHPkjjPmChXBhJ82d" Name="Layers" Kind="InputPin" />
+            <Pin Id="CBy6MVB5KaoPr4lnqiUTnV" Name="State Output" Kind="OutputPin" IsHidden="true" />
             <Pin Id="OQTUZicGCLJOChYKwt6VWo" Name="Material" Kind="OutputPin" />
             <Pin Id="Buc09tdaFnjPKirvI2ezGs" Name="Output" Kind="OutputPin" />
             <Pin Id="RRdZOsRlqFAOvjvd37AkEj" Name="Result" Kind="OutputPin" />
@@ -222,6 +223,7 @@
             <Pin Id="RHD6CJoKD4eOjM5VvPKBLm" Name="Position" Kind="InputPin" />
             <Pin Id="GymMorUUqmoOkBCNFVeo1D" Name="Size" Kind="InputPin" />
             <Pin Id="SCI7rD4gDYEL2vtdqpdQbe" Name="Assign Vertex ID" Kind="InputPin" />
+            <Pin Id="Iszf7jR8N1rPfbKcXlxBl1" Name="Output" Kind="OutputPin" IsHidden="true" />
             <Pin Id="MlwITIwKhJkND7KOk3whTr" Name="Material" Kind="OutputPin" />
           </Node>
           <Node Bounds="89,1148,132,19" Id="JtvTiG7sgd2ObPvRcHy6kN">
@@ -382,6 +384,7 @@
             </p:NodeReference>
             <Pin Id="COnlEhaakStP17uKPVZFSs" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="AT3AQHIaR2cOwHhyoJsFqT" Name="Texture" Kind="InputPin" />
+            <Pin Id="C5UI6UOrLvxOITiX4mp562" Name="State Output" Kind="OutputPin" IsHidden="true" />
             <Pin Id="DcWhLrccA3xQKcoYbArR5t" Name="Output" Kind="OutputPin" />
             <Pin Id="Q8yUmzrPJLmNd794E8TyoL" Name="RW" Kind="InputPin" IsHidden="true" />
           </Node>
@@ -467,12 +470,12 @@
             <Pin Id="B1sZbRSqesxLxHvYNKHjQg" Name="Compare Function" Kind="InputPin" />
             <Pin Id="STiqgHGUMA5QFnKyiD9Uip" Name="Output" Kind="OutputPin" />
           </Node>
-          <Pad Id="UkDCea3NGYdPCalQ8wg8kS" Comment="Filter" Bounds="500,527,209,15" ShowValueBox="true" isIOBox="true" Value="Point">
+          <Pad Id="UkDCea3NGYdPCalQ8wg8kS" Comment="Filter" Bounds="500,527,216,15" ShowValueBox="true" isIOBox="true" Value="Point">
             <p:TypeAnnotation LastCategoryFullName="Stride.Graphics" LastDependency="VL.Devices.ZED.vl">
               <Choice Kind="TypeFlag" Name="TextureFilter" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="MWdNU7LvrFIL93DjL68ZIk" Comment="Address U" Bounds="520,560,74,15" ShowValueBox="true" isIOBox="true" Value="Clamp">
+          <Pad Id="MWdNU7LvrFIL93DjL68ZIk" Comment="Address U" Bounds="520,560,81,15" ShowValueBox="true" isIOBox="true" Value="Clamp">
             <p:TypeAnnotation LastCategoryFullName="Stride.API.Graphics" LastDependency="VL.Stride.Runtime.vl">
               <Choice Kind="TypeFlag" Name="TextureAddressMode" />
             </p:TypeAnnotation>
@@ -549,6 +552,7 @@
             </p:NodeReference>
             <Pin Id="NtCDQDcYijeMA68lAS91q4" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="DurcSpiRU1jLQLS9enNa3V" Name="SDK GPU id" Kind="InputPin" IsHidden="true" />
+            <Pin Id="DgQPTnHzYXYP5H64ptSmnj" Name="Streaming Sources" Kind="InputPin" IsHidden="true" />
             <Pin Id="Fu9BSy7HQPpLmE2oSxMvCQ" Name="Device" Kind="InputPin" />
             <Pin Id="NQ68ne2ejy3MUNO8fJb07k" Name="Resolution" Kind="InputPin" />
             <Pin Id="VqJEhI8netdLT76ocOgL6i" Name="Depth Mode" Kind="InputPin" />
@@ -586,7 +590,7 @@
             <Pin Id="Lf7p2Zy5S9JPE6zz7zyP1u" Name="Resource Format" Kind="OutputPin" />
             <Pin Id="PYSstJvvLa9NasbZmF7doo" Name="Exists" Kind="OutputPin" />
           </Node>
-          <Node Bounds="70,1871,63,19" Id="Gen45QR11kULiynxW8NjgN">
+          <Node Bounds="69,1860,63,19" Id="Gen45QR11kULiynxW8NjgN">
             <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.Runtime.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <FullNameCategoryReference ID="Stride" />
@@ -599,23 +603,28 @@
             <Pin Id="I6rhToFJAUsLVxx409Hxby" Name="Enabled" Kind="InputPin" />
             <Pin Id="AmMBgpI8X5cLjv8M7jkxF5" Name="Output" Kind="OutputPin" />
           </Node>
-          <Node Bounds="70,1939,205,19" Id="EKyPqJW4X7bLKBF01DZVtM">
+          <Node Bounds="69,1928,205,19" Id="EKyPqJW4X7bLKBF01DZVtM">
             <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.Runtime.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <FullNameCategoryReference ID="Stride" />
               <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
             </p:NodeReference>
-            <Pin Id="PT9U2xnJouAMX46XIv2p7A" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="TlaC9UJDF1fOUI6vGrruql" Name="Bounds" Kind="InputPin" DefaultValue="1000, 40, 786, 432" IsHidden="true" />
             <Pin Id="Bq0GYfXtN9sNOosD6MGbum" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="SfK9ts5aaHtLRyOoZWIgMy" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="Pwl3laTg1PiOIAKpazk4kP" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="Lb3UrpqTBOyOoF5comcBHY" Name="Back Buffer Format" Kind="InputPin" IsHidden="true" />
             <Pin Id="E9URdGRt8TSOYhfWQfEZBO" Name="Depth Buffer Format" Kind="InputPin" IsHidden="true" />
+            <Pin Id="VnqK62hCCe8OGBwzoqSwwH" Name="Input Priority" Kind="InputPin" IsHidden="true" />
+            <Pin Id="PT9U2xnJouAMX46XIv2p7A" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="OpSMBSZdbuJMV3SklssV0T" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Kg8OdDTVwRBQK9LtBpZ29e" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
+            <Pin Id="IMneSChCzBFMy676sJIZxq" Name="Is Borderless" Kind="InputPin" IsHidden="true" />
             <Pin Id="Rqs3x1eNRakLQ8VVvACDMJ" Name="Input" Kind="InputPin" />
             <Pin Id="RXKM4alpTRPNHk72alE7gp" Name="Camera" Kind="InputPin" />
             <Pin Id="Sj0vPZMq9DMOflUkfRrwPc" Name="Enable Default Camera" Kind="InputPin" />
             <Pin Id="OewarTA3bAuLsc31dkXD6U" Name="Title" Kind="InputPin" />
+            <Pin Id="IW4RRqwLlvpMc1OwSTt1Iw" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
             <Pin Id="UnzQKGrgO8SNfnan4T1Sui" Name="Clear Color" Kind="InputPin" />
             <Pin Id="Bp1UOx4T8IhQPjF8NWHrto" Name="Clear" Kind="InputPin" />
             <Pin Id="KOkbYg2xL88NkgFpQwXivx" Name="Post Effects" Kind="InputPin" />
@@ -626,6 +635,7 @@
             <Pin Id="TGBq78L9ByhN0fSvBGOFbT" Name="Model Effect Name" Kind="InputPin" IsHidden="true" />
             <Pin Id="Gi9f2Fv5Q74L436wSaFIPR" Name="Additional Scene Renderers" Kind="InputPin" IsHidden="true" />
             <Pin Id="KlaVR3o2FbAMbF6ZoozTtm" Name="Enabled" Kind="InputPin" />
+            <Pin Id="My1YNj3ciNiNUnJCKyMDpI" Name="Input Source" Kind="InputPin" IsHidden="true" />
             <Pin Id="VwpYjjhTh1OQNUYrBXVMgi" Name="Present Interval" Kind="InputPin" />
             <Pin Id="EPjVSn1tNlWOTrEluIKNMG" Name="Output" Kind="OutputPin" />
             <Pin Id="K5uCur9PcJ0N5koI7CkHHp" Name="Client Bounds" Kind="OutputPin" />
@@ -639,13 +649,16 @@
             <Pin Id="T4xBu9T5jpFNiqxlmfWbNx" Name="Bind Depth As Resource During Transparent Rendering" Kind="InputPin" IsHidden="true" />
             <Pin Id="NwxPXFNfEHHLOWXCxtJbWb" Name="Back Buffer" Kind="OutputPin" IsHidden="true" />
             <Pin Id="AoRUcyjpiMpLmMUqrYM0Ql" Name="Depth Buffer" Kind="OutputPin" IsHidden="true" />
+            <Pin Id="FuyLS7x7DvAO4L7mbN7XDO" Name="Present Call Intercept" Kind="InputPin" IsHidden="true" />
+            <Pin Id="UPgiKQVbkf7LXrs9FvKyx1" Name="Output Color Space" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Ps2iEtodjb6MD7UVtfqYvm" Name="Backbuffer Format" Kind="InputPin" IsHidden="true" />
           </Node>
-          <Pad Id="EWOfW9ZUsmSM8UUZggKSCk" Comment="Clear Color" Bounds="150,1918,136,15" ShowValueBox="true" isIOBox="true" Value="0.2152941, 0.2152941, 0.2152941, 1">
+          <Pad Id="EWOfW9ZUsmSM8UUZggKSCk" Comment="Clear Color" Bounds="149,1907,136,15" ShowValueBox="true" isIOBox="true" Value="0.2152941, 0.2152941, 0.2152941, 1">
             <p:TypeAnnotation LastCategoryFullName="Color" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="RGBA" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="108,1766,205,19" Id="GP0EOI0uHw1MUH6f8fJLMZ">
+          <Node Bounds="109,1770,205,19" Id="GP0EOI0uHw1MUH6f8fJLMZ">
             <p:NodeReference LastCategoryFullName="Stride.Lights" LastDependency="VL.Stride.Runtime.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <FullNameCategoryReference ID="Stride.Lights" />
@@ -665,6 +678,7 @@
             <Pin Id="ILYieoJpy8pMumXw0I7p7x" Name="Children" Kind="InputPin" />
             <Pin Id="HR4nkDO0Q0SLtZF7zSxFHV" Name="Name" Kind="InputPin" />
             <Pin Id="Sl7k0JgCmxIL69Prn6cI7h" Name="Enabled" Kind="InputPin" />
+            <Pin Id="VVcVl07FBzkMQFcIlT6nnN" Name="Output" Kind="OutputPin" IsHidden="true" />
             <Pin Id="CVoEpM5cZesP6BHgY6jh08" Name="Entity" Kind="OutputPin" />
           </Node>
         </Canvas>
@@ -747,6 +761,6 @@
     </Node>
   </Patch>
   <NugetDependency Id="At3uuz1vz3zNaiZyEgZKDC" Location="VL.Devices.ZED" Version="0.0.0" />
-  <NugetDependency Id="Kez695BU5gNLTmwjcmIzC0" Location="VL.Stride.Runtime" Version="2024.6.6" />
+  <NugetDependency Id="Kez695BU5gNLTmwjcmIzC0" Location="VL.Stride.Runtime" Version="2025.7.4" />
   <NugetDependency Id="J9J1b2NqKt8P1GtVlqS1vN" Location="VL.Fuse" Version="1.0.3-beta06" />
 </Document>
